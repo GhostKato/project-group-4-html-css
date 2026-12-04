@@ -1,6 +1,6 @@
 # Team project: green harvest
 
-### Description:
+## Description:
 
 This is a website focused on selling organic vegetables. The site provides an
 opportunity users to get acquainted with a variety of vegetables, their prices,
@@ -11,9 +11,9 @@ interaction.
 
 ![hero](./src/img/readme/hero.png)
 
----
 
-### Features:
+
+## Features:
 
 1. **Interface:**
 
@@ -54,9 +54,9 @@ interaction.
 
 ![how-it-works](./src/img/readme/how-it-works.png)
 
----
 
-### Stages of implementation:
+
+## Stages of implementation:
 
 1. **Interface design:**
 
@@ -80,9 +80,9 @@ interaction.
 
 ![menu](./src/img/readme/menu.png)
 
----
 
-### Advantages of using:
+
+## Advantages of using:
 
 - **Convenience of shopping**: Easy access to all available vegetables, theirs
   characteristics and prices.
@@ -93,9 +93,9 @@ interaction.
 - **Adaptability**: Convenient use on any device - smartphones, tablets,
   desktops.
 
----
 
-### Technologies used:
+
+## Technologies used:
 
 1. **Programming languages:**
 
