@@ -11,76 +11,70 @@ interaction.
 
 ![hero](./src/img/readme/hero.png)
 
-
-
 ## Features:
 
-1. **Interface:**
+1\. **Interface:**
 
-   - Stylish and natural design, emphasizing the organic nature of products.
-   - Easy navigation: quick access to information about vegetables and the
-     opportunity view prices and availability.
-   - Detailed information about each product (photo, price, description,
-     availability).
+- Stylish and natural design, emphasizing the organic nature of products.
+- Easy navigation: quick access to information about vegetables and the
+  opportunity view prices and availability.
+- Detailed information about each product (`photo`, `price`, `description`,
+  `availability`).
 
 ![header](./src/img/readme/header.png)
 
-2. **Section with products:**
+2\. **Section with products:**
 
-   - List of vegetables with images, prices and descriptions.
+- List of vegetables with images, prices and descriptions.
 
 ![vegatables](./src/img/readme/vegatables.png)
 
-3. **Section for communication with the seller:**
+3\. **Section for communication with the seller:**
 
-   - Users can send a message to the seller through the form by specifying name,
-     email and inquiry.
-   - The feedback form helps to quickly get advice on Products.
+- Users can send a message to the seller through the form by specifying `name`,
+  `email` and inquiry.
+- The feedback form helps to quickly get advice on Products.
 
 ![your-order](./src/img/readme/your-order.png)
 
-4. **Advantages of organic products:**
+4\. **Advantages of organic products:**
 
-   - The site has a special section telling about the benefits of organic
-     vegetables for health and environment.
+- The site has a special section telling about the benefits of organic
+  vegetables for health and environment.
 
 ![discount](./src/img/readme/discount.png)
 
-5. **Animations and Effects:**
+5\. **Animations and Effects:**
 
-   - Smooth animations and effects when hovering over elements for improvement
-     user experience.
-   - Interaction with site elements becomes more intuitive and pleasant.
+- Smooth animations and effects when hovering over elements for improvement
+  user experience.
+- Interaction with site elements becomes more intuitive and pleasant.
 
 ![how-it-works](./src/img/readme/how-it-works.png)
 
-
-
 ## Stages of implementation:
 
-1. **Interface design:**
+1\. **Interface design:**
 
-   - Development of site layouts with an emphasis on natural colors and
-     simplicity use.
-   - Choice of fonts and colors that emphasize eco-oriented themes the Site.
+- Development of site layouts with an emphasis on natural colors and
+  simplicity use.
+- Choice of fonts and colors that emphasize eco-oriented themes the Site.
 
 ![reviews](./src/img/readme/reviews.png)
 
-2. **Testing:**
+2\. **Testing:**
 
-   - Testing the site on different devices and browsers to ensure adaptability
-     and stability across all platforms.
+- Testing the site on different devices and browsers to ensure adaptability
+  and stability across all platforms.
 
 ![footer](./src/img/readme/footer.png)
 
-3. **Launch and support:**
+3\. **Launch and support:**
 
-   - Publishing a site on the Internet and then updating based on the reverse
-     user communications.
+- Publishing a site on the Internet and then updating based on the reverse
+  user communications.
 
 ![menu](./src/img/readme/menu.png)
-
-
 
 ## Advantages of using:
 
@@ -90,24 +84,20 @@ interaction.
   consultations.
 - **Advantages of organic products**: Information on the benefits of organic
   vegetables and their impact on health.
-- **Adaptability**: Convenient use on any device - smartphones, tablets,
-  desktops.
-
-
+- **Adaptability**: Convenient use on any device - `smartphones`, `tablets`,
+  `desktops`.
 
 ## Technologies used:
 
 1. **Programming languages:**
-
-   - **JavaScript**
+   - `JavaScript`
 
 2. **Other technologies:**
-
-   - **Git** (for version control).
+   - `Git` (for version control).
 
 3. **Adaptability:**
-   - Use **CSS Media Queries** to ensure adaptability.
-   - **Flexbox** for flexible arrangement of elements on different devices.
+   - Use `CSS Media Queries` to ensure adaptability.
+   - `Flexbox` for flexible arrangement of elements on different devices.
 
 ---
 
