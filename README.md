@@ -86,8 +86,7 @@ all devices.
      mobile, tablet, and desktop viewports and browsers.
 
 4. **Launch and support:**
-   - Building the production bundle with `Vite`, deploying to `GitHub Pages`,
-     and refining features based on user feedback.
+   - Building the production bundle with `Vite`, deploying to `Vercel`, and refining features based on user feedback.
 
 ## Advantages of using:
 
@@ -110,7 +109,7 @@ all devices.
 2. **Build Tools & Libraries:**
    - `Vite` (`vite-plugin-html-inject`)
    - `Modern Normalize`
-   - `Git` & `GitHub Pages`
+   - `Git` & `Vercel`
 
 3. **Adaptability & Graphics:**
    - Responsive `<picture>` (`WebP` & `Retina 2x`)
